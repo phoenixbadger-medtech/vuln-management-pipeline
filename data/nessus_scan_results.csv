@@ -1,0 +1,8 @@
+Asset_Name,Asset_Criticality,Internet_Facing,CVE,CVSS,EPSS,Vulnerability_Name,Severity
+PaymentGateway-01,High,True,CVE-2021-44228,10.0,0.95,Apache Log4j RCE,Critical
+PaymentGateway-02,High,True,CVE-2021-44228,10.0,0.95,Apache Log4j RCE,Critical
+InternalDB-01,High,False,CVE-2020-1472,10.0,0.01,NetLogon Elevation of Privilege,Critical
+BatchProcessor-01,Medium,False,CVE-2014-0160,5.0,0.85,OpenSSL Heartbleed,Medium
+TestServer-01,Low,False,CVE-2021-34527,8.8,0.05,Windows PrintNightmare,High
+PaymentGateway-01,High,True,-,0.0,0.0,TLS Version 1.0 Protocol Detection,Low
+InternalDB-01,High,False,-,0.0,0.0,TLS Version 1.0 Protocol Detection,Low
